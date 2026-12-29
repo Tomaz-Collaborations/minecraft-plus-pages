@@ -312,6 +312,8 @@ key_key.cycleRight:key.keyboard.unknown
 key_key.horsecall.call_or_spur_horse:key.keyboard.g
 key_key.gapclosersys.backdash:key.keyboard.r
 key_key.music_disc_maker.open_equipped_boombox:key.keyboard.equal
+key_key.wolfstatushud.wolf_whisle_use:key.keyboard.z
+key_key.spyglasszoomhotkey.spyglass_use:key.mouse.5
 soundCategory_master:1.0
 soundCategory_music:1.0
 soundCategory_record:1.0
