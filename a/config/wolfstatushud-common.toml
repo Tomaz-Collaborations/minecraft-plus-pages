@@ -1,7 +1,0 @@
-#The X offset of the Wolf Status HUD. (Type of INT. Range of -8000~8000.)
-#Range: -8000 ~ 8000
-pivotXoffset = 0
-#The Y offset of the Wolf Status HUD. (Type of INT. Range of -8000~8000.)
-#Range: -8000 ~ 8000
-pivotYoffset = 0
-
